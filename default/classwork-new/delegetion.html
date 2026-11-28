@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>classwork</title>
+  <link rel="stylesheet" href="../../css/delegetion.css">
+  <style>
+    #parent,
+    #child,
+    #inner-child {
+      margin: 16px;
+      padding: 16px;
+      border: 1px solid #ffc107;
+      border-radius: 4px;
+      color: #fff;
+      font-weight: 500;
+      font-size: 18px;
+    }
+
+    #parent {
+      background-color: #673ab7;
+    }
+
+    #child {
+      background-color: #448aff;
+    }
+
+    #inner-child {
+      background-color: #009688;
+    }
+
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+    }
+
+    button {
+      margin: 4px;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      margin: 16px;
+      padding: 8px;
+      background-color: #fff;
+      list-style: none;
+      user-select: none;
+      outline: 2px solid tomato;
+    }
+
+    .tags__item {
+      margin: 4px;
+    }
+
+    .tags__btn {
+      border: 1px solid #212121;
+      border-radius: 4px;
+      display: inline-block;
+      padding: 4px 10px 4px;
+
+      font-size: 24px;
+      font-family: inherit;
+      color: #212121;
+      font-weight: 500;
+      text-align: center;
+      white-space: nowrap;
+      text-decoration: none;
+      outline: none;
+
+      background-color: #fff;
+      cursor: pointer;
+    }
+
+    .tags__btn--active {
+      color: #fff;
+      background-color: #3f51b5;
+    }
+  </style>
+</head>
+
+<body>
+  <a href="../../default/classwork-new/">go back</a>
+
+  <div id="parent">
+    PARENT
+    <div id="child">
+      CHILD
+      <div id="inner-child">INNER-CHILD</div>
+    </div>
+  </div>
+
+  <button class="js-add-btn">Add Button</button>
+  <hr />
+
+  <div class="container js-container">
+    <button type="button">Button 1</button>
+    <button type="button">Button 2</button>
+    <button type="button">Button 3</button>
+    <button type="button">Button 4</button>
+    <button type="button">Button 5</button>
+  </div>
+
+  <ul class="tags js-tags">
+    <li class="tags__item">
+      <button class="tags__btn" data-value="html">#html</button>
+    </li>
+    <li class="tags__item">
+      <button class="tags__btn" data-value="css">#css</button>
+    </li>
+    <li class="tags__item">
+      <button class="tags__btn" data-value="javascript">#javascript</button>
+    </li>
+    <li class="tags__item">
+      <button class="tags__btn" data-value="npm">#npm</button>
+    </li>
+    <li class="tags__item">
+      <button class="tags__btn" data-value="webpack">#webpack</button>
+    </li>
+    <li class="tags__item">
+      <button class="tags__btn" data-value="react">#react</button>
+    </li>
+    <li class="tags__item">
+      <button class="tags__btn" data-value="redux">#redux</button>
+    </li>
+    <li class="tags__item">
+      <button class="tags__btn" data-value="nodejs">#nodejs</button>
+    </li>
+  </ul>
+
+   <div class="palette js-palette"></div>
+
+  <script type="module" src="../../js/classwork-new/delegetion.js"> </script>
+</body>
+
+</html>

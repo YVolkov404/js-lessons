@@ -5,6 +5,7 @@
     flex-direction: row;
     justify-content: space-between;
 }
+
 button {
     width: 100px;
     margin: 0;
@@ -13,7 +14,28 @@ button {
     background-color:black;
     color: azure;
 }
+
+button,
+label {
+  cursor: pointer;
+}
+
 p {
     margin: 0;
     font-size: 40px;
+}
+
+input {
+  font: inherit;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+.section {
+  padding-top: 40px;
+  padding-bottom: 40px;
 }

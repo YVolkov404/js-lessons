@@ -32,13 +32,13 @@ console.log('--------------- Example 02 ---------------');
 
 const container = document.querySelector('.js-container');
 
-container.addEventListener('click', onClick)
+container.addEventListener('click', onClick);
 
 function onClick(evt) {
   if (evt.target.nodeName !== 'BUTTON') {
     return;
-  };
-  
+  }
+
   console.log(evt.target.textContent);
 }
 
@@ -55,4 +55,46 @@ function onAddBtnClick() {
 
   container.appendChild(btn);
   labelCounter += 1;
+}
+
+console.log('--------------- Example 03 ---------------');
+
+// ! example 1
+
+// const tagsContainer = document.querySelector('.js-tags');
+// let selectedTag = null;
+
+// tagsContainer.addEventListener('click', onTagsContainerClick);
+
+// function onTagsContainerClick(evt) {
+//   if (evt.target.nodeName !== 'BUTTON') {
+//     return;
+//   }
+
+//   const currentActiveBtn = document.querySelector('.tags__btn--active');
+//   console.log(currentActiveBtn);
+
+//   // currentActiveBtn?.currentActiveBtn.classList.remove('tags__btn--active');
+
+//   if(currentActiveBtn) {
+//     currentActiveBtn.classList.remove('tags__btn--active');
+//   }
+
+//   const nextActiveBtn = evt.target;
+//   nextActiveBtn.classList.add('tags__btn--active');
+
+//   selectedTag = nextActiveBtn.dataset.value;
+//   console.log(selectedTag);
+// }
+
+// ! example 2
+
+const tagsContainer = document.querySelector('.js-tags');
+
+tagsContainer.addEventListener('click', onTagsContainerClick);
+
+function onTagsContainerClick(evt) {
+  if (evt.target.nodeName !== 'BUTTON') {
+    return;
+  }
 }
